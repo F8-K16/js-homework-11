@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Cart</title>
+    <style>
+      table,
+      th,
+      td {
+        border: 1px solid black;
+        border-collapse: collapse;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>DANH SÁCH SẢN PHẨM</h2>
+    <table cellpadding="10">
+      <thead>
+        <tr>
+          <th>STT</th>
+          <th>Tên sản phẩm</th>
+          <th>Giá</th>
+          <th>Thêm vào giỏ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td class="name">Sản phẩm 1</td>
+          <td class="price">1000</td>
+          <td>
+            <input type="number" class="qty" value="1" min="1" />
+            <button class="add-btn">Thêm vào giỏ</button>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td class="name">Sản phẩm 2</td>
+          <td class="price">2000</td>
+          <td>
+            <input type="number" class="qty" value="1" min="1" />
+            <button class="add-btn">Thêm vào giỏ</button>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td class="name">Sản phẩm 3</td>
+          <td class="price">3000</td>
+          <td>
+            <input type="number" class="qty" value="1" min="1" />
+            <button class="add-btn">Thêm vào giỏ</button>
+          </td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td class="name">Sản phẩm 4</td>
+          <td class="price">4000</td>
+          <td>
+            <input type="number" class="qty" value="1" min="1" />
+            <button class="add-btn">Thêm vào giỏ</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <h2>Giỏ hàng</h2>
+    <div class="cart-list"></div>
+    <script src="./cart.js"></script>
+    <script>
+      const cart = new Cart(".cart-list", ".add-btn");
+    </script>
+  </body>
+</html>
